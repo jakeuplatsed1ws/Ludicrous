@@ -6,7 +6,12 @@ targets:
     type: application
     platform: iOS
     deploymentTarget: "16.0"
-    sources: [Ludicrous]
+    sources:
+      - path: .
+        excludes:
+          - ".github"
+          - "README.md"
+          - "project.yml"
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.ludicrous.app
